@@ -111,9 +111,3 @@ Ce projet démontre la maîtrise de :
 * **Orchestration :** Utilisation de Dagster (Software-Defined Assets).
 * **Python :** Manipulation de Pandas, SQLAlchemy et simulation de données.
 * **Business Logic :** Traduction de règles métier (Maintenance prédictive) en code.
-
----
-
-### Prochaine étape possible pour toi ?
-
-Est-ce que tu veux que je t'explique comment mettre ce projet sur **GitHub** ? C'est le meilleur moyen de montrer ce code à un recruteur ou un collègue.
