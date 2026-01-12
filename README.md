@@ -28,8 +28,7 @@ Tu as besoin de **Python** (3.8+) installé sur ta machine.
 Assure-toi d'être dans ton dossier de travail :
 
 ```bash
-cd C:\Users\faceb\OneDrive - DVHE\Bureau\database
-
+cd C:\Users\...
 ```
 
 ### 2. Installer les dépendances
